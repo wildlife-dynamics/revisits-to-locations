@@ -1,21 +1,10 @@
-name:  # Title Case, e.g. "My Ecoscope Workflow Template"
-
-# at least one author is required
+name: revisits-to-locations
 author:
-  - name: ""
-    organization: ""
-    email: ""
-
-description: # A short description
-
-# todo: add example
-theory: "" # optional
-
-# todo: add example
-output_comment: "" # optional
-
-# optional
-# example
-# citation: 
-#   - Wu, Y. et al. (2025). "Monitoring elephant spatial patterns with Ecoscope workflows."
-citation: [] 
+- name: Rodney Omukuti
+  organization: Wildlife Dynamics
+  email: rodney@wildlifedynamics.com
+description: >-
+  Shows where an EarthRanger subject group's animals return most often: a grid over the GPS tracks,
+  each cell scored by how many times the tracks pass through it (recursion), coloured pale yellow
+  (rarely visited) to dark red (frequently revisited), one view per subject or one for the group.
+citation: []
